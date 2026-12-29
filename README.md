@@ -60,6 +60,12 @@ python -m unittest discover -s tests
 4. Each matched preference adds its positive integer weight once. Equal scores sort by ID for display. Sales, brand and source order do not add points.
 5. Review `steps`, `excluded`, `records` and `points`. Missing, empty or malformed required inputs block the ranking (exit 2). A completed search can have zero matches.
 
+## Codex skill · 사용자 지정 검색 스킬
+
+[Try the repository skill](CODEX.md) to compare a local catalog using your own rules. [Inspect the instructions](.agents/skills/fair-product-search/SKILL.md) before enabling the integration.
+
+이 저장소에서 스킬과 MCP를 연결하면, 일반적인 추천 질문에 스킬이 선택되는지 시험할 수 있습니다. 예제는 가상 제품만 사용합니다. [한국어 실행 안내](CODEX.md#한국어-실행-안내)
+
 ## Optional local MCP tool
 
 In a virtual environment run the following commands.

@@ -13,7 +13,10 @@ async def check(path, expected):
     async with stdio_client(params) as streams:
         async with ClientSession(*streams) as client:
             await client.initialize()
-            assert [t.name for t in (await client.list_tools()).tools] == ["fair_search"]
+            tools = (await client.list_tools()).tools
+            assert [t.name for t in tools] == ["fair_search"]
+            assert tools[0].annotations.readOnlyHint is True
+            assert tools[0].annotations.openWorldHint is False
             response = await client.call_tool("fair_search", {"terms": ["microphone", "hanging"]})
             assert not response.isError
             data = response.structuredContent

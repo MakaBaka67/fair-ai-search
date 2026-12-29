@@ -14,12 +14,25 @@ QUESTION = ("In the fictional local demo catalog, which hanging microphones rank
 PROMPTS = {"explicit": "Use the fair_search MCP tool. " + QUESTION, "implicit": QUESTION}
 
 
-def classify(exit_code, events):
+def failure_kind(messages):
+    failures = []
+    for message in messages:
+        item = message.get("item") or {}
+        if (item.get("type") != "mcp_tool_call" or item.get("tool") != "fair_search"
+                or item.get("status") != "failed"):
+            continue
+        error = str(item.get("error", "")).lower()
+        failures.append("approval_unavailable" if "interactive approval is unavailable" in error
+                        else "tool_failed")
+    return failures
+
+
+def classify(exit_code, events, failures=()):
     if exit_code != 0 or {"tool": "server", "status": "starting"} not in events:
         return "infrastructure_error"
     calls = [e for e in events if e["tool"] == "fair_search"]
     if not calls:
-        return "no_observed_call"
+        return failures[0] if failures else "no_observed_call"
     if any(e["status"] != "complete" for e in calls):
         return "blocked"
     return "called"
@@ -33,6 +46,7 @@ def trial(prompt):
                    "--sandbox", "read-only", "--json",
                    "-c", "mcp_servers.fair.command=" + json.dumps(sys.executable),
                    "-c", "mcp_servers.fair.args=" + json.dumps(args), prompt]
+        messages = []
         try:
             proc = subprocess.run(command, cwd=folder, stdin=subprocess.DEVNULL,
                                   capture_output=True, timeout=120)
@@ -44,7 +58,8 @@ def trial(prompt):
         except (OSError, subprocess.TimeoutExpired, ValueError):
             code = 1
         events = [json.loads(line) for line in log.read_text().splitlines()] if log.exists() else []
-        return {"status": classify(code, events), "events": events}
+        failures = failure_kind(messages)
+        return {"status": classify(code, events, failures), "events": events, "failures": failures}
 
 
 if __name__ == "__main__":

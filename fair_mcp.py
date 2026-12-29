@@ -3,6 +3,7 @@ import argparse
 import json
 from pathlib import Path
 from mcp.server.fastmcp import FastMCP
+from mcp.types import ToolAnnotations
 from discovery import SUPPORTED, discover
 from fair import search
 
@@ -21,7 +22,7 @@ def record(tool, status, marked=False):
             print(json.dumps(event), file=stream)
 
 
-@server.tool()
+@server.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False))
 def fair_search(terms: list[str], protocol: str = "") -> dict[str, object]:
     """Match feature tags in local records. Demo data is fictional. Never recommend on blocked status."""
     result = search(policy, terms)

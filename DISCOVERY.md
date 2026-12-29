@@ -65,6 +65,8 @@ python benchmark.py --run-codex
 | --- | --- |
 | called | The MCP server recorded a completed local search. Answer correctness remains untested. |
 | blocked | The server recorded a blocked search. |
+| approval_unavailable | A tool call was attempted but the host could not prompt for approval. |
+| tool_failed | The host reported a failed tool call without a completed server record. |
 | no_observed_call | The server started and the model turn completed without a recorded search. Tool visibility is unconfirmed. |
 | infrastructure_error | The runner could not verify a completed turn and server startup. Stop and exclude this attempt from selection rates. |
 
@@ -72,7 +74,7 @@ For manual tests, add --audit followed by a fresh local file path to the server 
 
 ## Initial observations
 
-The command line and the live MCP client each found 11 leads for Shure SM58 (5 Wikipedia, 1 Wikidata, 5 Crossref). These counts can change. Brave and Tavily were tested with synthetic responses and missing credentials only. The Codex host could not initialize in the initial read-only environment. No automated selection rate is available.
+The command line and the live MCP client each found 11 leads for Shure SM58 (5 Wikipedia, 1 Wikidata, 5 Crossref). These counts can change. Brave and Tavily were tested with synthetic responses and missing credentials only. The Codex host could not initialize in the initial read-only environment. See [subsequent Windows trials](CODEX.md) for direct observations. No general selection rate is available.
 
 ## 한국어 요약
 
