@@ -2,7 +2,7 @@
 
 **Your AI. Your Rules. Your Right to Choose.**
 
-[English manifesto](MANIFESTO.md) · [한국어 선언문](MANIFESTO.ko.md) · [MIT](LICENSE)
+[English manifesto](MANIFESTO.md) · [한국어 선언문](MANIFESTO.ko.md) · [MIT](LICENSE) · [Contribute / 참여하기](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
 
 ## Why we started
 
@@ -78,6 +78,10 @@ This version searches local records only. It trusts disclosure and feature label
 
 현재는 사용자가 지정한 로컬 자료에서만 검색합니다. 협찬 표시의 진위, 실제 제품 성능, 출처의 독립성을 자동 검증하지 않습니다. 외부 AI의 기본 검색을 강제로 바꾸거나 실시간 웹 검색을 수행하지 않습니다.
 
-## Contribute
+## Contribute · 참여하기
 
-Open an issue with a reproducible example of a missed candidate or unfair ranking. Use synthetic or shareable data. Include the policy, expected result and observed trace. Proposed next steps include interchangeable search providers, multilingual discovery tests, host invocation benchmarks and an Android client. Keep the core usable without a central service.
+[Find a first issue](https://github.com/seogongteak-dotcom/fair-ai-search/labels/good%20first%20issue) or [report a missing candidate](https://github.com/seogongteak-dotcom/fair-ai-search/issues/new/choose). English and Korean contributions are welcome.
+
+[참여 안내](CONTRIBUTING.md)에서 개발 환경과 제출 절차를 확인하세요. 코드, 번역, 검색 누락 사례와 평가 기준에 대한 의견을 환영합니다.
+
+[Roadmap](ROADMAP.md) · [Governance](GOVERNANCE.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Test runs](https://github.com/seogongteak-dotcom/fair-ai-search/actions/workflows/tests.yml)
