@@ -1,0 +1,28 @@
+name: FAIR tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run offline ranking tests
+        run: python -m unittest discover -s tests -v
+      - name: Install optional MCP dependencies
+        run: python -m pip install -r requirements-mcp.txt
+      - name: Check MCP success and refusal to rank incomplete inputs
+        run: python tests/check_mcp.py
