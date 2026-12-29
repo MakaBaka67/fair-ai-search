@@ -1,0 +1,51 @@
+# Project FAIR · Fair AI Search
+
+**Your AI. Your Rules. Your Right to Choose.**
+
+[한국어 선언문](MANIFESTO.md) · [English manifesto](MANIFESTO.en.md) · [MIT](LICENSE)
+
+AI assistants can narrow thousands of possibilities down to a handful of names. Who gets left out before the comparison even begins? We want people to choose the sources, inspect the rules and see when a search failed.
+
+AI가 추천한 몇 가지 후보만 보고 결정할 때, 비교할 기회조차 얻지 못한 제품은 무엇일까요? Project FAIR는 사용자가 검색 출처와 평가 기준을 직접 정하고 누락된 절차를 확인할 수 있도록 시작한 오픈소스 프로젝트입니다.
+
+## Try it locally · 로컬 실행
+
+Version 0.1.0 is a local reference implementation. Run from the repository root with Python 3.12. The core needs no network, account or third-party package. All sample microphones are fictional.
+
+```sh
+python fair.py
+python fair.py examples/policy.json microphone hanging
+python -m unittest discover -s tests
+```
+
+예제에서 흰색 본체와 흰색 케이블은 필수입니다. 넓은 수음 범위에 3점, 긴 케이블에 2점을 줍니다. 판매량이 0인 D가 3점, A가 2점입니다. B는 협찬 자료라 제외하고 C는 흰색 케이블 정보가 없어 제외합니다. [설정](examples/policy.json)에서 긴 케이블 점수를 4로 바꾸면 A가 앞섭니다.
+
+## How to inspect the decision
+
+1. Point `sources` at trusted local JSON arrays relative to the policy file. See [sample records](examples/catalog.json). Use a stable ID across sources and a traceable evidence reference.
+2. Every query term must match a feature tag (case-insensitive). Required and weighted feature names match exactly. Query arguments replace the default terms.
+3. Only records explicitly marked `sponsored: false` qualify. Conflicting eligible feature sets for a shared ID suspend that candidate. Duplicate evidence earns no points.
+4. Each matched preference adds its positive integer weight once. Equal scores sort by ID for display. Sales, brand and source order do not add points.
+5. Review `steps`, `excluded`, `records` and `points`. Missing, empty or malformed required inputs block the ranking (exit 2). A completed search can have zero matches.
+
+## Optional local MCP tool
+
+In a virtual environment run the following commands.
+
+```sh
+python -m pip install -r requirements-mcp.txt
+python tests/check_mcp.py
+python fair_mcp.py examples/policy.json
+```
+
+The last command waits for an MCP client on stdio. Configure a local client to launch the environment's Python with absolute paths to fair_mcp.py and your trusted policy as arguments. Call `fair_search` with `{"terms":["microphone","hanging"]}`. Treat blocked or empty results as no recommendation. Returned evidence and error details may reach your AI provider. Keep private data out of shared fixtures.
+
+## Limits · 한계
+
+This version searches local records only. It trusts disclosure and feature labels. It cannot detect concealed sponsorship, guarantee source coverage, force a host AI to use the tool or audit its internal ranking. The trace describes this run only.
+
+현재는 사용자가 지정한 로컬 자료에서만 검색합니다. 협찬 표시의 진위, 실제 제품 성능, 출처의 독립성을 자동 검증하지 않습니다. 외부 AI의 기본 검색을 강제로 바꾸거나 실시간 웹 검색을 수행하지 않습니다.
+
+## Contribute
+
+Open an issue with a reproducible example of a missed candidate or unfair ranking. Use synthetic or shareable data. Include the policy, expected result and observed trace. Proposed next steps include interchangeable search providers, multilingual discovery tests, host invocation benchmarks and an Android client. Keep the core usable without a central service.

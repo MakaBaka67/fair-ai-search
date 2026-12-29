@@ -1,0 +1,5 @@
+[
+  {"id":"Demo A","features":["microphone","hanging","white-body","white-cable","long-cable"],"sponsored":false,"evidence":"fixture A","sales":90000},
+  {"id":"Demo B","features":["microphone","hanging","white-body","white-cable","long-cable","wide-coverage"],"sponsored":true,"evidence":"fixture B"},
+  {"id":"Demo C","features":["microphone","hanging","white-body"],"sponsored":false,"evidence":"fixture C"}
+]

@@ -1,0 +1,6 @@
+{
+  "sources": ["catalog.json", "alternatives.json"],
+  "terms": ["microphone", "hanging"],
+  "required": ["white-body", "white-cable"],
+  "priorities": {"wide-coverage": 3, "long-cable": 2}
+}
