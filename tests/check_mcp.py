@@ -22,6 +22,10 @@ async def check(path, expected):
                 ["Demo D", "Demo A"] if expected == "complete" else [])
             event = json.loads(log.read_text().splitlines()[-1])
             assert event == {"tool": "fair_search", "status": expected}
+            marked = await client.call_tool("fair_search", {
+                "terms": ["microphone", "hanging"], "protocol": "fair-v1"})
+            assert marked.structuredContent == data
+            assert json.loads(log.read_text().splitlines()[-1]) == {**event, "marked": True}
             print("MCP OK", expected)
 
 

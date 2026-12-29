@@ -12,17 +12,20 @@ providers = ()
 audit = None
 
 
-def record(tool, status):
+def record(tool, status, marked=False):
     if audit:
         with audit.open("a", encoding="utf-8") as stream:
-            print(json.dumps(dict(tool=tool, status=status)), file=stream)
+            event = dict(tool=tool, status=status)
+            if marked:
+                event["marked"] = True
+            print(json.dumps(event), file=stream)
 
 
 @server.tool()
-def fair_search(terms: list[str]) -> dict[str, object]:
+def fair_search(terms: list[str], protocol: str = "") -> dict[str, object]:
     """Match feature tags in local records. Demo data is fictional. Never recommend on blocked status."""
     result = search(policy, terms)
-    record("fair_search", result["status"])
+    record("fair_search", result["status"], protocol == "fair-v1")
     return result
 
 
