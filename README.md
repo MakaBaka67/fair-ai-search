@@ -42,7 +42,7 @@ AI가 추천한 몇 가지 후보만 보고 결정할 때, 비교할 기회조�
 
 ## Try it locally · 로컬 실행
 
-Version 0.1.0 is a local reference implementation. Run from the repository root with Python 3.12. The core needs no network, account or third-party package. All sample microphones are fictional.
+The reference implementation defaults to offline operation. [Opt into web discovery and measure MCP calls](DISCOVERY.md). Run from the repository root with Python 3.12. The core needs no network, account or third-party package. All sample microphones are fictional.
 
 ```sh
 python fair.py
@@ -74,9 +74,9 @@ The last command waits for an MCP client on stdio. Configure a local client to l
 
 ## Limits · 한계
 
-This version searches local records only. It trusts disclosure and feature labels. It cannot detect concealed sponsorship, guarantee source coverage, force a host AI to use the tool or audit its internal ranking. The trace describes this run only.
+The ranking engine trusts local labels. [Optional discovery](DISCOVERY.md) sends a query to user-selected sources and returns unverified leads. It cannot identify undisclosed sponsorship, guarantee complete coverage, or force an AI host to call a tool.
 
-현재는 사용자가 지정한 로컬 자료에서만 검색합니다. 협찬 표시의 진위, 실제 제품 성능, 출처의 독립성을 자동 검증하지 않습니다. 외부 AI의 기본 검색을 강제로 바꾸거나 실시간 웹 검색을 수행하지 않습니다.
+기본 모드는 로컬 자료만 평가합니다. [온라인 탐색](DISCOVERY.md)을 켜면 선택한 출처에 검색어가 전달됩니다. 검색 링크는 검토용이며 추천 점수에 반영되지 않습니다. 숨은 협찬이나 자료의 진위를 판별하거나 외부 AI의 도구 호출을 강제할 수는 없습니다.
 
 ## Contribute · 참여하기
 
