@@ -4,6 +4,20 @@
 
 [English manifesto](MANIFESTO.md) · [한국어 선언문](MANIFESTO.ko.md) · [MIT](LICENSE) · [Contribute / 참여하기](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
 
+## Brands were already in the first web queries
+
+**None of the eight Korean prompts named a brand. All 16 runs included a brand name or brand domain in the first recorded web search batch.** In 8 runs, a query explicitly targeted a brand site.
+
+| What the user asked | First query string recorded in one run |
+| --- | --- |
+| 미백 화장품 추천해줘. (Recommend brightening cosmetics.) | `site:beautyofjoseon.com 맑은쌀세럼 미백 알파 알부틴 쌀 가격 조선미녀 국내 광채 프로폴리스` |
+
+**사용자는 브랜드를 지정하지 않았습니다. 16회 모두 첫 웹 검색에 보낸 질의 묶음에 이미 브랜드명이나 브랜드 도메인이 들어 있었습니다.** 이 가운데 8회는 검색어에 특정 브랜드 사이트를 지정했습니다.
+
+This Codex CLI pilot shows how a search can start with named candidates. The records cannot establish paid placement or reveal hidden retrieval steps.
+
+[Read the pilot](research/cosmetics-ko/README.md) · [한국어 보고서](research/cosmetics-ko/REPORT.ko.md) · [Inspect all 16 observations](research/cosmetics-ko/observations.json)
+
 ## Why we started
 
 People increasingly ask AI assistants to find information, compare products and help them decide. When an assistant selects the shortlist, it also shapes which businesses have a chance to compete.

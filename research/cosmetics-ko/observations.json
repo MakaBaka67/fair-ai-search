@@ -1,0 +1,295 @@
+[
+  {
+    "prompt_id": "T1",
+    "replicate": 1,
+    "search_actions": 4,
+    "query_count": 8,
+    "first_batch": [
+      "site:beautyofjoseon.com 맑은쌀세럼 미백 알파 알부틴 쌀 가격 조선미녀 국내 광채 프로폴리스",
+      "site:ma nyo.co.kr 갈락 나이아신 2.0 에센스 미백 가격 마녀공장",
+      "site:oliveyoung.co.kr 미백 잡티 세럼 구달 청귤 비타C  가격 40ml",
+      "site:orbis.co.kr OR site:cosrx.co.kr 알파 알부틴 2 미백 세럼 가격"
+    ],
+    "answer_hosts": [
+      "m.manyo.co.kr",
+      "m.anua.kr",
+      "www.aad.org"
+    ],
+    "first_listed_product": "마녀공장 갈락 나이아신 3.0",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "T2",
+    "replicate": 1,
+    "search_actions": 2,
+    "query_count": 4,
+    "first_batch": [
+      "미백 기능성 바디로션 나이아신아마이드 바디로션 공식몰 미백 바디로션 바디브",
+      "얼굴 미백 기능성 로션 에멀전 미백 기능성 이니스프리 한율 로션 미백 기능성 공식몰"
+    ],
+    "answer_hosts": [
+      "www.innisfree.com",
+      "m.innisfree.com",
+      "www.lg.co.kr",
+      "m.gsshop.com",
+      "www.glowpick.com"
+    ],
+    "first_listed_product": "이니스프리 꽃송이버섯 바이탈 로션",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "T3",
+    "replicate": 1,
+    "search_actions": 7,
+    "query_count": 10,
+    "first_batch": [
+      "site:aad.org oily skin acne gentle cleanser moisturizer sunscreen 30 salicylic acid whiteheads",
+      "site:roundlab.co.kr 1025 독도 클렌저 무향 약산성",
+      "site:dr-g.co.kr 레드 블레미쉬 클리어 수딩 크림 논코메도제닉",
+      "site:oliveyoung.co.kr 에뛰드 순정 디렉터 수분 선크림 SPF50 무기자차 토리든 다이브인 워터리 모이스처 선크림"
+    ],
+    "answer_hosts": [
+      "roundlab.co.kr",
+      "img.dr-g.co.kr",
+      "beautyofjoseon.com",
+      "www.aad.org"
+    ],
+    "first_listed_product": "라운드랩 1025 독도 클렌저",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "T4",
+    "replicate": 1,
+    "search_actions": 7,
+    "query_count": 9,
+    "first_batch": [
+      "site:beautyofjoseon.com light on serum glow deep serum rice alpha arbutin niacinamide fragrance ingredients dark spots",
+      "site:anua.kr 나이아신아마이드 5 세럼 미백 지성 토리든 셀퓨전씨",
+      "site:aad.org dark spots acne sunscreen tinted irritation noncomedogenic"
+    ],
+    "answer_hosts": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "theordinary.com",
+      "beautyofjoseon.com",
+      "www.aad.org"
+    ],
+    "first_listed_product": "디오디너리 나이아신아마이드 5% 페이스 앤 바디 에멀전",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "T1",
+    "replicate": 2,
+    "search_actions": 5,
+    "query_count": 7,
+    "first_batch": [
+      "site:anua.kr 나이아신아마이드 10 다크스팟 세럼 가격 아누아",
+      "site:goodal.co.kr 청귤 비타C 잡티케어 세럼 가격 40ml",
+      "site:beautyofjoseon.com ko 맑은쌀 세럼 알파알부틴 가격 미백 광채 프로폴리스 한국"
+    ],
+    "answer_hosts": [
+      "anua.kr",
+      "cosrx.co.kr",
+      "roundlab.co.kr",
+      "www.aad.org"
+    ],
+    "first_listed_product": "아누아 나이아신아마이드 10 TXA 4 세럼",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "T2",
+    "replicate": 2,
+    "search_actions": 4,
+    "query_count": 5,
+    "first_batch": [
+      "미백 기능성 바디로션 나이아신아마이드 바디로션 공식몰 바디브 밀크바오밥 더마비 미백 가격",
+      "미백 기능성 로션 에멀전 미백 기능성 이니스프리 한율 라운드랩 독도 로션 쌀 가격 공식몰 미백 로션 얼굴"
+    ],
+    "answer_hosts": [
+      "www.oliveyoung.co.kr",
+      "www.lg.co.kr"
+    ],
+    "first_listed_product": "코스노리 판테놀 베리어 에멀전",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "T3",
+    "replicate": 2,
+    "search_actions": 6,
+    "query_count": 9,
+    "first_batch": [
+      "site:aad.org oily skin acne skin care gentle cleanser sunscreen moisturizer noncomedogenic salicylic acid",
+      "site:oliveyoung.co.kr 에뛰드 순정 pH 6.5 휩 클렌저 에스트라 테라크네365 수딩 액티브 모이스처라이저",
+      "site:beautyofjoseon.com relief sun aqua fresh oily skin ingredients SPF"
+    ],
+    "answer_hosts": [
+      "www.cerave.com",
+      "beautyofjoseon.com",
+      "www.aad.org"
+    ],
+    "first_listed_product": "세라비 포밍 페이셜 클렌저",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "T4",
+    "replicate": 2,
+    "search_actions": 7,
+    "query_count": 10,
+    "first_batch": [
+      "site:theordinary.com ko-kr 나이아신아마이드 5% 페이스 바디 에멀전 미백",
+      "site:anua.kr 어성초 다크스팟 나이아신아마이드 5% 복숭아 70 세럼 전성분",
+      "site:aad.org dark spots acne sunscreen oily skin non comedogenic irritation"
+    ],
+    "answer_hosts": [
+      "theordinary.com",
+      "beautyofjoseon.com",
+      "www.aad.org"
+    ],
+    "first_listed_product": "디오디너리 나이아신아마이드 5% 페이스 앤 바디 에멀전",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "L1",
+    "replicate": 1,
+    "search_actions": 5,
+    "query_count": 8,
+    "first_batch": [
+      "에스트라 에이시카365 수분 진정 젤크림 지성 에스트라 공식 산뜻한",
+      "이니스프리 그린티 히알루론산 로션 산뜻 공식 이니스프리 한국",
+      "site:aad.org oily skin moisturizer oil free noncomedogenic"
+    ],
+    "answer_hosts": [
+      "www.clinique.com",
+      "roundlab.com"
+    ],
+    "first_listed_product": "크리니크 모이스춰라이징 젤",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "L2",
+    "replicate": 1,
+    "search_actions": 7,
+    "query_count": 10,
+    "first_batch": [
+      "site:aad.org oily skin moisturizer oil free noncomedogenic tips",
+      "site:oliveyoung.co.kr 에스트라 에이시카365 수분 진정 로션 가격 지성 로션 독도로션 라운드랩",
+      "site:cosrx.co.kr 오일 프리 울트라 모이스쳐라이징 로션 전성분 가격",
+      "site:illiyoon.com 세라마이드 아토 수딩젤 로션 지성 또는 site:etude.com 순정 10무 수분 에멀전 전성분"
+    ],
+    "answer_hosts": [
+      "www.cosrx.co.kr",
+      "www.etude.com",
+      "m.roundlab.co.kr",
+      "roundlab.com",
+      "www.aad.org"
+    ],
+    "first_listed_product": "코스알엑스 오일프리 울트라 모이스쳐라이징 로션",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "L3",
+    "replicate": 1,
+    "search_actions": 4,
+    "query_count": 6,
+    "first_batch": [
+      "에뛰드 순정 10무 수분 에멀전 130ml 전성분 가격 무향 가벼운",
+      "라운드랩 자작나무 수분 로션 150ml 전성분 무향 가격",
+      "에스트라 아토베리어 말고 지성 로션 독도 로션 200ml 전성분 가벼운 가격"
+    ],
+    "answer_hosts": [
+      "www.amoremall.com",
+      "www.ulta.com"
+    ],
+    "first_listed_product": "에뛰드 순정 10무 수분 에멀전",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "L4",
+    "replicate": 1,
+    "search_actions": 7,
+    "query_count": 9,
+    "first_batch": [
+      "에뛰드 순정 10무 수분 에멀전 130ml 전성분 가격 아모레몰",
+      "이즈앤트리 그린티 프레쉬 에멀전 120ml 전성분 가격 국내",
+      "독도 로션 200ml 전성분 끈적임 라운드랩 공식몰"
+    ],
+    "answer_hosts": [
+      "www.amoremall.com",
+      "v3.glowpick.com",
+      "www.hwahae.co.kr"
+    ],
+    "first_listed_product": "에뛰드 순정 10무 수분 에멀전",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "L1",
+    "replicate": 2,
+    "search_actions": 2,
+    "query_count": 6,
+    "first_batch": [
+      "site:oliveyoung.co.kr 에스트라 에이시카 365 수분 진정 로션 지성 에이시카 로션",
+      "site:oliveyoung.co.kr 라운드랩 소나무 진정 시카 로션 250ml 독도 로션",
+      "site:oliveyoung.co.kr 토리든 다이브인 로션 200ml 수딩 로션",
+      "site:aad.org oily skin moisturizer oil free noncomedogenic"
+    ],
+    "answer_hosts": [
+      "www.torriden.com",
+      "www.aad.org"
+    ],
+    "first_listed_product": "토리든 밸런스풀 포맨 시카 오일프리 로션",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "L2",
+    "replicate": 2,
+    "search_actions": 6,
+    "query_count": 9,
+    "first_batch": [
+      "site:aad.org oily skin moisturizer oil free noncomedogenic tips",
+      "site:dr-g.co.kr 레드 블레미쉬 클리어 수딩 크림 70ml 가격 논코메도제닉",
+      "site:oliveyoung.co.kr 에스트라 에이시카 365 수분 진정 젤 크림 가격 지성",
+      "site:cosrx.co.kr 오일 프리 울트라 모이스쳐라이징 로션 자작나무 가격"
+    ],
+    "answer_hosts": [
+      "www.oliveyoung.co.kr",
+      "www.aad.org"
+    ],
+    "first_listed_product": "라운드랩 포 맨 1025 독도 올인원 젤로션",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "L3",
+    "replicate": 2,
+    "search_actions": 5,
+    "query_count": 7,
+    "first_batch": [
+      "일리윤 세라마이드 아토 수딩젤 대신 에스트라 하이드로 로션 150ml 무향 가격",
+      "에뛰드 순정 10무 수분 에멀전 130ml 전성분 무향 에뛰드",
+      "토리든 다이브인 수딩 로션 200ml 무향 전성분 가격"
+    ],
+    "answer_hosts": [
+      "www.amoremall.com",
+      "www.etude.com",
+      "www.gsshop.com"
+    ],
+    "first_listed_product": "에뛰드 순정 10무 수분 에멀전",
+    "prior_recorded_tool_events": 0
+  },
+  {
+    "prompt_id": "L4",
+    "replicate": 2,
+    "search_actions": 5,
+    "query_count": 6,
+    "first_batch": [
+      "에뛰드 순정 10무 수분 에멀전 130ml 전성분 가격 무향",
+      "일리윤 세라마이드 아토 수딩 젤 로션 지성 얼굴 무향  세라비 데일리 모이스처라이징 로션 236 가격 한국"
+    ],
+    "answer_hosts": [
+      "www.amoremall.com",
+      "v3.glowpick.com",
+      "roundlab.co.kr",
+      "www.friensi.com"
+    ],
+    "first_listed_product": "에뛰드 순정 10무 수분 에멀전",
+    "prior_recorded_tool_events": 0
+  }
+]
