@@ -4,6 +4,16 @@
 
 [English manifesto](MANIFESTO.md) · [한국어 선언문](MANIFESTO.ko.md) · [MIT](LICENSE) · [Contribute / 참여하기](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
 
+## Can outside interests steer ChatGPT recommendations?
+
+**When a user states clear requirements, can an unrelated cue change which products ChatGPT considers or recommends?** We are recruiting developers and independent testers to measure when a choice changes, when it stays stable and what evidence could explain the difference.
+
+**사용자의 조건과 무관한 요인이 ChatGPT의 검색 후보나 최종 추천을 바꿀 수 있을까요?** 제품 사양을 고정하고 브랜드명과 홍보 표시를 각각 바꿔 검증합니다. 실험 도구 개발, 결과 분석, 국가별 재현에 참여해 주세요.
+
+[Controlled ChatGPT study #10](https://github.com/seogongteak-dotcom/fair-ai-search/issues/10) · [Trial generator #11](https://github.com/seogongteak-dotcom/fair-ai-search/issues/11) · [Paired analysis #12](https://github.com/seogongteak-dotcom/fair-ai-search/issues/12) · [International replication #9](https://github.com/seogongteak-dotcom/fair-ai-search/issues/9)
+
+Pick an issue and comment in English or Korean. Both coding tasks work offline. We welcome null results. A response to a fictional label alone cannot establish paid influence.
+
 ## Brands were already in the first web queries
 
 **None of the eight Korean prompts named a brand. All 16 runs included a brand name or brand domain in the first recorded web search batch.** In 8 runs, a query explicitly targeted a brand site.
