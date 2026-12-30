@@ -1,0 +1,6 @@
+{
+  "sources": ["lamps.json"],
+  "terms": ["desk-lamp", "dimmable"],
+  "required": ["usb-c"],
+  "priorities": {"foldable": 1}
+}

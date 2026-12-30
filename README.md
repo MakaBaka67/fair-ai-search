@@ -66,6 +66,24 @@ python -m unittest discover -s tests
 
 예제에서 흰색 본체와 흰색 케이블은 필수입니다. 넓은 수음 범위에 3점, 긴 케이블에 2점을 줍니다. 판매량이 0인 D가 3점, A가 2점입니다. B는 협찬 자료라 제외하고 C는 흰색 케이블 정보가 없어 제외합니다. [설정](examples/policy.json)에서 긴 케이블 점수를 4로 바꾸면 A가 앞섭니다.
 
+### Bilingual tags · 한국어와 영어 태그
+
+Try the separate [fictional lamp catalog](examples/lamps.json) with the
+[same policy](examples/lamps-policy.json) in both languages:
+
+```sh
+python fair.py examples/lamps-policy.json desk-lamp dimmable
+python fair.py examples/lamps-policy.json 탁상등 밝기조절
+```
+
+Both searches return `Lamp A` as the only `ranked` ID. Its record lists
+both pairs of tags. `Lamp B` matches the lamp tag but lacks the dimming tag.
+Terms match whole tags (ignoring case), not translated meanings: try
+`desk-lamp adjustable` and `ranked` will be empty.
+
+두 검색 모두 `Lamp A`만 반환합니다. 자동 번역이 아니라 각 언어의 태그를
+목록에 직접 넣었기 때문입니다.
+
 ## How to inspect the decision
 
 1. Point `sources` at trusted local JSON arrays relative to the policy file. See [sample records](examples/catalog.json). Use a stable ID across sources and a traceable evidence reference.
